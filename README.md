@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ravindudemel2004/Ravindudemel2004/main/banner.svg" width="100%" alt="Ravindu De Mel — Computer Engineering Undergraduate">
+  <img src="./banner.svg" width="100%" alt="Ravindu De Mel — Computer Engineering Undergraduate">
 </p>
 
 <p align="center">
